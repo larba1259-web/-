@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', SFMono-Regular, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #E4E3E0;
+  color: #141414;
+  overflow-x: hidden;
+}
+
+/* Neo brutalism thick box shadow utility */
+.neo-box-shadow {
+  box-shadow: 4px 4px 0px 0px #141414;
+}
+
+.neo-box-shadow-sm {
+  box-shadow: 2px 2px 0px 0px #141414;
+}
+
+.neo-box-shadow-hover:hover {
+  box-shadow: 6px 6px 0px 0px #141414;
+  transform: translate(-2px, -2px);
+}
+
+.neo-box-shadow-pushed {
+  box-shadow: 1px 1px 0px 0px #141414;
+  transform: translate(3px, 3px);
+}
+
+/* Keyframe Animations */
+@keyframes pulse-slow {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 3s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+

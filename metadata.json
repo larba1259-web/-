@@ -1,0 +1,6 @@
+{
+  "name": "구구단 마스터",
+  "description": "구구단을 직관적인 시각화, 음성 지원, 게임화된 퀴즈, 그리고 정밀 오답 노트와 학습 그리드로 재미있게 마스터하는 교육용 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
